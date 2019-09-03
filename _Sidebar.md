@@ -1,9 +1,8 @@
 # Index
 
 * 기본 정보
+  [명명 규칙](https://github.com/kseymin/postup_api/wiki/%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
   
-  [기본명명규칙](https://github.com/kseymin/postup_api/wiki/%EA%B8%B0%EB%B3%B8-%EB%AA%85%EB%AA%85-%EA%B7%9C%EC%B9%99)
-
   [DB(엔티티) 설명](https://github.com/kseymin/postup_api/wiki/%EC%97%94%ED%8B%B0%ED%8B%B0(DB)-%EC%84%A4%EB%AA%85)
 
   
