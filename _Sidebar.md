@@ -13,3 +13,5 @@
   [User](https://github.com/kseymin/postup_api/wiki/USER-%EB%A9%94%EC%86%8C%EB%93%9C)
 
   [Team](https://github.com/kseymin/postup_api/wiki/Team-%EB%A9%94%EC%86%8C%EB%93%9C)
+
+  [Board](https://github.com/kseymin/postup_api/wiki/Board-%EB%A9%94%EC%86%8C%EB%93%9C)
