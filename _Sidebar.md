@@ -9,6 +9,7 @@
   
 
 * 엔티티 별 메소드
+
   [메소드 규칙](https://github.com/kseymin/postup_api/wiki/%EB%A9%94%EC%86%8C%EB%93%9C-%EA%B7%9C%EC%B9%99)
 
   [User](https://github.com/kseymin/postup_api/wiki/USER-%EB%A9%94%EC%86%8C%EB%93%9C)
