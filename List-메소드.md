@@ -68,7 +68,7 @@ return : entity.list
 
 ## 추가 메소드
 
-**//find card to list_id 리스트가 가지고잇는 카드 모두 가져오기**
+**//find card to list_id 리스트가 가지고있는 카드 모두 가져오기**
 
 url: @PostMapping("/cards/id")
 
