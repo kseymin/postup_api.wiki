@@ -87,9 +87,7 @@ url:   @DeleteMapping("/id")
 
 결과 : (삭제한) 유저
 
-
-
-**//userid check **
+** //userid check **
 
 url:    @PostMapping("/check")
 
@@ -97,7 +95,8 @@ url:    @PostMapping("/check")
 
 결과 : 중복되면 False 를 준다. 중복안되면 True
 
-//Login check and throw User //로그인확인하고 유저로 던져줌
+
+** //Login check and throw User **
 
 url:    @PostMapping("/login_user")
 
