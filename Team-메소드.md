@@ -20,7 +20,7 @@ return: team
 
 ### READ
 
-// find whole Team 모든 팀 정보 가져오기
+**// find whole Team 모든 팀 정보 가져오기**
 
 url: @GetMapping("/findall")
 
