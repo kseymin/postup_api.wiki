@@ -10,97 +10,99 @@ Long| String|String |String|String|String
 
 url: @PostMapping("/making")
 
-요청데이터:user_id,pwd,email,name   (string)
+param: user_id,pwd,email,name   (string)
 
-결과값: 유저
+return: user
 
 **//Read all**
 
 
 url :   @GetMapping("/findall")
 
-결과값 : 리스트 형식의 유저
+param: none
+
+return : 리스트 형식의 유저
 
 **//Read one**
 
 url : @PostMapping("/id")
 
-요청데이터: id  (테이블 id long)
+param: id  (테이블 id long)
 
-결과값: 유저
+return: user
 
 **//user serach by user_id**
 
 url:    @PostMapping("/user_id")
 
-요청데이터 : user_id  (string)
+param : user_id  (string)
 
-결과 : 유저
+return : user
 
 **//find board by user**
 
 url:    @PostMapping("/boards/id")
 
-요청데이터: id (long)  
+param : id (long)  
 
-결과 : 리스트 형식의 보드
+return : List<board> (리스트 형식의 보드)
 
 **//change User info**
 
 url: @PutMapping("/update")
 
-요청데이터 : id,password,email,name  (long, String *)
+param : id,password,email,name  (long, String *)
 
-결과 : (바뀐) 유저
+return : (바뀐) user
 
 
 **//change User password**
 
 url:    @PostMapping("/change_password")
 
-요청데이터: id,password (long,string)    
+param: id,password (long,string)    
 
-결과 : (바뀐) 유저
+return : (바뀐) 유저
 
 **//addTeam**
 
 url:    @PostMapping("/addteam")
 
-요청데이터: id, team_id (long,integer) (user테이블아이디,팀테이블아이디)    
+param: id, team_id (long,integer) (user테이블아이디,팀테이블아이디)    
 
-결과 : 유저
+return : 유저
 
 
 **//find belong teams**
 
 url:    @PostMapping("/findteam")
 
-요청데이터 : id (long)    
+param : id (long)    
 
-결과 : 리스트 형태의 해당하는 팀 
+return : 리스트 형태의 해당하는 팀 
 
 **//Delete user**
 
 url:   @DeleteMapping("/id")
 
-요청 데이터: id (long)
+param: id (long)
 
-결과 : (삭제한) 유저
+return : (삭제한) 유저
 
 ** //userid check **
 
 url:    @PostMapping("/check")
 
-요청데이터: user_id (String)
+param: user_id (String)
 
-결과 : 중복되면 False 를 준다. 중복안되면 True
+return : 중복되면 False 를 준다. 중복안되면 True
 
 
 ** //Login check and throw User **
 
 url:    @PostMapping("/login_user")
 
-요청데이터: user_id, password (string*)
+param: user_id, password (string*)
 
-결과 :    유저 / 문제가있을 시 Error
+return :    유저 / 문제가있을 시 Error
 
