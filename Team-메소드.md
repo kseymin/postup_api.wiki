@@ -4,7 +4,11 @@ ID | name | Description
 
 Integer|String|string
 
-# 메소드 설명
+# 메소드
+
+## CRUD 메소드
+
+### CRETAE
 
 **//create Team**
 
@@ -14,13 +18,28 @@ param: name,description (String*)
 
 return: team
 
-**//search Team by id**
+### READ
+
+**//find Team by id**
 
 url: @PostMapping("/id")
 
 param : id (Integer)
 
 return: team
+
+### UPDATE
+
+**//update**
+
+url : @PostMapping("/update")
+      @PutMapping("/update")
+
+param: id , name ,description (integer, string, string)
+
+return : team
+
+### DELETE
 
 **//delete team**
 
@@ -30,11 +49,3 @@ param: id (Integer)
 
 return : team
  
-**//update**
-
-url : @PostMapping("/update")
-      @PutMapping("/update")
-
-param: id , name ,description (integer, string, string)
-
-return : team
