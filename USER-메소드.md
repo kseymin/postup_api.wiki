@@ -1,7 +1,7 @@
 # User DB 구조
 
 ID | USERID | NAME | PWD | EMAIL |IMG_URL
-
+Long| String|String |String|String|String
 로 구성되어있습니다.
 
 # 메소드
