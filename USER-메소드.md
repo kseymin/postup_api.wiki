@@ -91,7 +91,7 @@ param: id,password (long,string)
 
 return : (바뀐) user
 
-** //userid check **
+**//userid check**
 
 url:    @PostMapping("/check")
 
@@ -100,7 +100,7 @@ param: user_id (String)
 return : 중복되면 False 를 준다. 중복안되면 True
 
 
-** //Login check  **
+**//Login check**
 
 url:    @PostMapping("/login_user")
 
