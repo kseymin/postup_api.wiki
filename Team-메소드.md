@@ -20,6 +20,15 @@ return: team
 
 ### READ
 
+// find whole Team 모든 팀 정보 가져오기
+
+url: @GetMapping("/findall")
+
+param: none
+
+return : List<Team>
+
+
 **//find Team by id**
 
 url: @PostMapping("/id")
