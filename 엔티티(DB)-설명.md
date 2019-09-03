@@ -19,3 +19,13 @@ _**http://localhost:8080/h2-console/**_
 접속 후  jdbc url:jdbc:h2:mem:testdb   ,  name : sa 
 
 로 접속해서 확인 가능 합니다.
+
+## 중요 참고 사항
+
+User / Board / List / Card / CardContent / data
+
+각 엔티티는 앞선 순서대로 부모의 역할을 하며 보드 없이는 리스트 를 만들 수없으며
+
+리스트 없이 카드 를 만들수 없는 참조 형태로 만들어져 있습니다.
+
+
