@@ -1,6 +1,7 @@
 # DB 구조
 
 ID | name | Description
+
 Integer|String|string
 
 # 메소드 설명
