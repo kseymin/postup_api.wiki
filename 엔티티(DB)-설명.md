@@ -1,4 +1,4 @@
-#DB 와 엔티티
+# DB 와 엔티티
 
 현 프로젝트는 Hibernate를 이용하여 제작하였기때문에 VO,DTO,DAO를 모두 Entity 클래스로 만들었습니다.
 
