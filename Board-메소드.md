@@ -8,13 +8,9 @@ INTEGER | STRING | STRING | LONG
 
 # 메소드
 
-**// Find All board **
+## CRUD 메소드
 
-url : @GetMapping("/findall")
-
-param : none
-
-return : list<board>
+### CRETAE
 
 **// Create board**
 
@@ -24,6 +20,16 @@ param : user_id , name, description (Long , String ,String)
 
 return : board
 
+### READ
+
+**// Find All board **
+
+url : @GetMapping("/findall")
+
+param : none
+
+return : list<board>
+
 **//Find one board**
 
 url : @PostMapping("/id")
@@ -31,6 +37,30 @@ url : @PostMapping("/id")
 param : id  (integer)
 
 return : board
+
+
+### UPDATE
+
+**//update board**
+
+url : @PostMapping("/update")
+
+param: id , name ,description (Integer , String , String)   
+
+return : (바뀐) board
+
+### DELETE
+
+**//delete board**
+
+url:    @DeleteMapping("/id")
+ 
+param : id (Integer)
+
+return : board
+
+## 추가 메소드
+
 
 **// Find all board  by User id  해당하는 유저의 보드 모두 가져오기**
 
@@ -49,18 +79,5 @@ param : id (integer) (board_id 값)
 
 return : List <entity.List>
 
-**//update board**
 
-url : @PostMapping("/update")
 
-param: id , name ,description (Integer , String , String)   
-
-return : (바뀐) board
-
-**//delete board**
-
-url:    @DeleteMapping("/id")
- 
-param : id (Integer)
-
-return : board
